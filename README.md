@@ -118,7 +118,7 @@ mkdir -p .agent/skills
 
 # Клонируйте навык в проект
 cd .agent/skills
-git clone h
+git clone https://github.com/OrierPazzle/antiplagiat_human.git
 ```
 
 #### Способ Б: Глобальная установка (для всех проектов)
@@ -126,7 +126,7 @@ git clone h
 ```bash
 # Клонируйте в глобальную директорию навыков Antigravity
 cd ~/.gemini/antigravity/skills  # Глобальная директория навыков Antigravity
-git clone h
+git clone https://github.com/OrierPazzle/antiplagiat_human.git
 ```
 
 #### Проверка установки
@@ -151,7 +151,7 @@ Codex использует `~/.codex/skills/` как глобальную дир
 # Откройте Codex
 # Введите $ и выберите "Skill Installer"
 # Вставьте следующий GitHub URL:
-h
+https://github.com/OrierPazzle/antiplagiat_human
 ```
 
 #### Способ Б: Ручная установка (глобально)
@@ -159,7 +159,7 @@ h
 ```bash
 # Клонируйте в глобальную директорию Codex
 cd ~/.codex/skills
-git clone h
+git clone https://github.com/OrierPazzle/antiplagiat_human.git
 
 # Перезапустите Codex
 ```
@@ -171,7 +171,7 @@ git clone h
 cd /path/to/your/thesis-project
 mkdir -p .agent/skills
 cd .agent/skills
-git clone h
+git clone https://github.com/OrierPazzle/antiplagiat_human.git
 ```
 
 ---
@@ -187,7 +187,7 @@ Cursor совместим со спецификацией Agent Skills и под
 3. Нажмите "Add Remote Rule (GitHub)"
 4. Введите URL репозитория:
    ```
-   https://github.com/Haimbeau1o/antiplagiat-human
+   https://github.com/OrierPazzle/antiplagiat_human
    ```
 
 #### Способ Б: Ручное клонирование
@@ -196,7 +196,7 @@ Cursor совместим со спецификацией Agent Skills и под
 # В директории проекта
 mkdir -p .agent/skills
 cd .agent/skills
-git clone h
+git clone https://github.com/OrierPazzle/antiplagiat_human.git
 ```
 
 ---
@@ -216,7 +216,7 @@ Claude Code использует директорию `.claude/skills/`.
 # В директории проекта
 mkdir -p .claude/skills
 cd .claude/skills
-git clone h
+git clone https://github.com/OrierPazzle/antiplagiat_human.git
 ```
 
 ---
@@ -241,7 +241,7 @@ git clone h
 # 1. Определите директорию навыков вашего агента (см. его документацию)
 # 2. Клонируйте навык
 cd <your-agent-skills-directory>
-git clone h
+git clone https://github.com/OrierPazzle/antiplagiat_human.git
 
 # 3. Перезапустите агент (если требуется)
 ```
@@ -252,7 +252,7 @@ git clone h
 
 Если в вашей среде нет Git, можно скачать ZIP-архив напрямую:
 
-1. Перейдите на [страницу GitHub Releases](h)
+1. Перейдите на [страницу GitHub Releases](https://github.com/OrierPazzle/antiplagiat_human/releases)
 2. Скачайте последнюю версию `antiplagiat-human.zip`
 3. Распакуйте в соответствующую директорию skills:
    - Antigravity: `.agent/skills/`
