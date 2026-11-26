@@ -1,0 +1,32 @@
+\chapter{Предлагаемый метод}
+
+\section{Модуль MV-FDE}
+
+Модуль MV-FDE разлагает входной ряд $X \in \mathbb{R}^{L \times N}$ на трендовую и остаточную составляющие:
+\begin{equation}
+  X_t = \mathrm{AvgPool}(X), \quad X_s = X - X_t,
+  \label{eq:decomp}
+\end{equation}
+где $X_t$ --- тренд, а $X_s$ --- остаток. Как видно из рисунка~\ref{fig:arch}, обе составляющие обрабатываются независимо.
+
+\begin{figure}[ht]
+  \centering
+  \includegraphics[width=0.8\textwidth]{img/arch.png}
+  \caption{Архитектура модели \model{}: модуль MV-FDE и модуль SAM}
+  \label{fig:arch}
+\end{figure}
+
+Возможно, в определённой степени такая декомпозиция потенциально может улучшать устойчивость к шуму. Модуль SAM вероятно снижает размывание внимания. Время обучения значительно сократилось --- с 40 до 25 минут.
+
+\begin{table}[ht]
+  \caption{Результаты на ETTh1}\label{tab:res}
+  \begin{tabular}{lc}
+    Модель & MSE \\
+    \model{} & 0.412 \\
+    Informer & 0.931 \\
+  \end{tabular}
+\end{table}
+
+Результаты приведены в таблице~\ref{tab:res}. Надеемся, что приведённый анализ окажется полезен читателю. **Ключевой результат**: модель работает лучше.
+
+Термин "декомпозиция" используется в смысле работы~\cite{wu2021autoformer}.
